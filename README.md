@@ -6,7 +6,7 @@
 
 ### 🛠️ What I build independently
 - **[AppealIQ](https://appealiq.com)** — AI-first property-tax-appeal platform that automates 90%+ of the appeal process. Next.js 14, Clerk, Stripe. → **[Live site](https://appealiq.com)** · **[Code](https://github.com/adschofield/appealiq)**
-- **terminal.house** — agent-native real-estate lead-data product: REST API + **MCP server** + webhooks. *(API live; public web UI in progress.)*
+- **terminal.house** — agent-native real-estate lead-data product: REST API + **MCP server** + webhooks + web UI. → **[Live demo](https://staging.terminal.house)**
 
 ### 💼 Products I've led
 - **[MoneyMaya](https://moneymaya.ai)** — a new online loan marketplace ("check offers in minutes"). Leading the cross-functional program to stand it up, end to end.
