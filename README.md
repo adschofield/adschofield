@@ -5,7 +5,7 @@
 ---
 
 ### 🛠️ What I build independently
-- **[AppealIQ](https://appealiq.com)** — AI-first property-tax-appeal platform that automates 90%+ of the appeal process. Next.js 14, Clerk, Stripe. → **[Live site](https://appealiq.com)** · **[Code](https://github.com/adschofield/appealiq)**
+- **AppealIQ** — AI-first property-tax-appeal platform that automates 90%+ of the appeal process (overassessment detection → appeal-package generation → filing). Next.js 14, Clerk, Stripe. → **[Code](https://github.com/adschofield/appealiq)**
 - **terminal.house** — agent-native real-estate lead-data product: REST API + **MCP server** + webhooks + web UI. → **[Live demo](https://staging.terminal.house)**
 
 ### 💼 Products I've led
